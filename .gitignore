@@ -1,0 +1,12 @@
+# Ignore everything by default.
+bert_financial_sentiment/
+roberta_financial_sentiment_model/
+
+best_bert_model.pt
+best_model_bert.pt
+best_model_cuda.pt
+
+chart_data.csv
+financial_topics_kecil.csv
+financial_topics.csv
+roberta_chart_data.xlsx
